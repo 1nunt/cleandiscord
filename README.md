@@ -33,7 +33,7 @@ The wallpaper is embedded directly in the CSS, so no separate image download is 
 ```powershell
 $themes = Join-Path $env:APPDATA "Vencord\themes"
 New-Item -ItemType Directory -Force -Path $themes | Out-Null
-Invoke-WebRequest "https://raw.githubusercontent.com/unfair1k/cleandiscord/main/wired-midnight.theme.css" -OutFile (Join-Path $themes "wired-midnight.theme.css")
+Invoke-WebRequest "https://raw.githubusercontent.com/1nunt/cleandiscord/main/wired-midnight.theme.css" -OutFile (Join-Path $themes "wired-midnight.theme.css")
 ```
 
 ## Install on Linux
@@ -49,7 +49,7 @@ For a standard Linux Vencord installation:
 
 ```bash
 mkdir -p "$HOME/.config/Vencord/themes"
-curl -fL "https://raw.githubusercontent.com/unfair1k/cleandiscord/main/wired-midnight.theme.css" \
+curl -fL "https://raw.githubusercontent.com/1nunt/cleandiscord/main/wired-midnight.theme.css" \
   -o "$HOME/.config/Vencord/themes/wired-midnight.theme.css"
 ```
 
