@@ -65,6 +65,10 @@ Replace the existing `wired-midnight.theme.css` with the latest version from thi
 - Base theme: [Midnight](https://github.com/refact0r/midnight-discord) by **refact0r**, loaded via its published stylesheet
 - Theme-specific styling, neutral grayscale palette, square-corner overrides, and embedded wallpaper are included in this repository.
 
+## Search keywords
+
+Vencord theme, Vencord themes, Discord theme, Discord themes, custom Discord CSS, Vencord CSS theme, Discord client customization, dark Discord theme, black Discord theme, minimalist Discord theme, Midnight Discord theme, Linux Discord theme, Windows Discord theme.
+
 ## Troubleshooting
 
 - **Theme does not show up:** confirm the file ends in `.theme.css` and is inside the folder opened by Vencord.
